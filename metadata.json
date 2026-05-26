@@ -1,0 +1,6 @@
+{
+  "name": "YFC Editorial Calendar",
+  "description": "Sleek, high-fidelity editorial calendar and workflow dashboard for YFC Americas Communications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
